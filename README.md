@@ -8,7 +8,6 @@ Welcome to my GitHub! 🚀 I'm a passionate Web Developer & Project Manager, ble
 
 ![Snake Animation](https://github.com/mazonk/mazonk/blob/output/github-contribution-grid-snake-dark.svg??palette=github-dark?timestamp=2025-03-10)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mazonk&theme=elegant)
 
 
 
